@@ -64,6 +64,46 @@
     <p class="small" id="updated">Data diperbarui: belum ada</p>
     <p class="error" id="error"></p>
   </section>
+  <section class="panel">
+  <h2>🌱 Piramida DIKW – Monitoring Tanah</h2>
+
+  <p class="small">
+    Penerapan konsep Data, Information, Knowledge, dan Wisdom
+    (DIKW) dalam sistem monitoring tanah menggunakan ESP32.
+  </p>
+
+  <h3>1. Data (Data)</h3>
+  <p>
+    Data merupakan hasil pengukuran langsung dari sensor.
+    Sistem ini menggunakan sensor DS18B20 untuk mengukur suhu tanah
+    dan sensor FC-28 untuk mengukur kelembapan tanah.
+    Selain itu, terdapat nilai ADC sebagai data mentah hasil pembacaan sensor.
+  </p>
+
+  <h3>2. Information (Informasi)</h3>
+  <p>
+    Data yang diperoleh dari sensor diolah menjadi informasi
+    yang lebih mudah dipahami, yaitu suhu tanah dalam satuan °C,
+    kelembapan tanah dalam persentase (%), nilai ADC, serta
+    kategori kondisi tanah berupa kering, lembap, atau basah.
+  </p>
+
+  <h3>3. Knowledge (Pengetahuan)</h3>
+  <p>
+    Informasi tersebut digunakan untuk memahami kondisi tanah.
+    Berdasarkan nilai kelembapan, pengguna dapat mengetahui
+    apakah tanah berada dalam kondisi kering, lembap, atau basah
+    sehingga dapat memperkirakan kebutuhan air tanaman.
+  </p>
+
+  <h3>4. Wisdom (Kebijaksanaan)</h3>
+  <p>
+    Hasil analisis digunakan sebagai dasar pengambilan keputusan
+    dalam pengelolaan air. Ketika tanah berada dalam kondisi kering,
+    pengguna dapat melakukan penyiraman. Jika tanah masih lembap
+    atau basah, penyiraman dapat disesuaikan dengan kebutuhan tanaman.
+  </p>
+</section>
   <footer>Memperbarui data setiap 3 detik saat aplikasi terbuka.</footer>
 </main>
 <script>
